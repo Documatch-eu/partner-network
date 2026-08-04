@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 50" width="240" height="50">
+  <title>Microsoft Dynamics</title>
+  <!-- Classic Microsoft Four-Color Squares -->
+  <g transform="translate(10, 11)">
+    <!-- Top Left - Red -->
+    <rect x="0" y="0" width="13" height="13" fill="#F25022" />
+    <!-- Top Right - Green -->
+    <rect x="15" y="0" width="13" height="13" fill="#7FBA00" />
+    <!-- Bottom Left - Blue -->
+    <rect x="0" y="15" width="13" height="13" fill="#00A4EF" />
+    <!-- Bottom Right - Yellow -->
+    <rect x="15" y="15" width="13" height="13" fill="#FFB900" />
+  </g>
+  <!-- Wordmark -->
+  <text x="50" y="32" font-family="'Inter', sans-serif" font-weight="600" font-size="18" fill="#505050" letter-spacing="-0.3px">
+    <tspan fill="#000000">Microsoft</tspan> Dynamics
+  </text>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "documatch-partner-network",
+  "description": "The European network for ECM, ERP, and CRM integrators. Boost your visibility and access qualified projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
